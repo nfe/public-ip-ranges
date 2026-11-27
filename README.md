@@ -5,8 +5,8 @@ Libere a entrada a partir destes IPs no seu firewall.
 
 | Formato | URL oficial | URL de reserva |
 |---|---|---|
-| JSON | https://ips.nfe.io/ips.json | https://nfe.github.io/public-ip-ranges/ips.json |
-| Texto (1 CIDR por linha) | https://ips.nfe.io/ips.txt | https://nfe.github.io/public-ip-ranges/ips.txt |
+| JSON | https://ips.nfe.io/ips.json | https://raw.githubusercontent.com/nfe/public-ip-ranges/main/ips.json |
+| Texto (1 CIDR por linha) | https://ips.nfe.io/ips.txt | https://raw.githubusercontent.com/nfe/public-ip-ranges/main/ips.txt |
 | DNS (firewalls com regra por nome) | `egress.nfe.io` (registro A) | — |
 
 ## Como usar
