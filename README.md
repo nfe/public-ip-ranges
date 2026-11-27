@@ -3,14 +3,15 @@
 Lista oficial dos IPs de onde **saem** as chamadas da NFE.io para os seus sistemas (webhooks e integrações).
 Libere a entrada a partir destes IPs no seu firewall.
 
-| Formato | URL oficial | URL de reserva |
-|---|---|---|
-| JSON | https://ips.nfe.io/ips.json | https://raw.githubusercontent.com/nfe/public-ip-ranges/main/ips.json |
-| Texto (1 CIDR por linha) | https://ips.nfe.io/ips.txt | https://raw.githubusercontent.com/nfe/public-ip-ranges/main/ips.txt |
-| DNS (firewalls com regra por nome) | `egress.nfe.io` (registro A) | — |
+| Arquivo | URL oficial | Também em | Reserva |
+|---|---|---|---|
+| IPs (JSON, estilo AWS/GitHub) | https://ip-ranges.nfe.io/ip-ranges.json | https://api.nfe.io/ip-ranges | https://raw.githubusercontent.com/nfe/public-ip-ranges/main/ip-ranges.json |
+| IPs (texto, 1 CIDR por linha) | https://ip-ranges.nfe.io/ip-ranges.txt | — | https://raw.githubusercontent.com/nfe/public-ip-ranges/main/ip-ranges.txt |
+| Metadados (IPs, domínios, segurança de webhooks, OIDC; estilo `api.github.com/meta`) | https://ip-ranges.nfe.io/meta.json | https://api.nfe.io/meta | https://raw.githubusercontent.com/nfe/public-ip-ranges/main/meta.json |
+| DNS para firewalls com regra por nome | `egress.nfe.io` (registro A) | — | — |
 
 ## Como usar
-- Prefira consumir `ips.json` e comparar o campo `syncToken` para detectar mudanças.
+- Prefira consumir `ip-ranges.json` (chave `hooks`) e comparar o campo `syncToken` para detectar mudanças.
 - Avisamos com **30 dias de antecedência** antes de incluir ou retirar um IP (`effective_from` de cada prefixo). O histórico de commits deste repositório é o registro público de mudanças.
 - O IP é uma camada extra. **Valide sempre a assinatura HMAC dos webhooks** (veja a documentação de webhooks da NFE.io).
 - Para chamar a API da NFE.io (`api.nfe.io`, `api.nfse.io`), libere a **saída por nome (FQDN)**; esses endereços usam CDN e os IPs de entrada mudam.

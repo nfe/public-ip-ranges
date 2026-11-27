@@ -1,0 +1,23 @@
+{
+  "syncToken": "1795737600",
+  "createDate": "2026-11-27-00-00-00",
+  "hooks": [
+    "34.44.243.117/32"
+  ],
+  "integrations": [
+    "34.44.243.117/32"
+  ],
+  "prefixes": [
+    {
+      "ip_prefix": "34.44.243.117/32",
+      "service": "hooks",
+      "services": [
+        "hooks",
+        "integrations"
+      ],
+      "direction": "egress",
+      "effective_from": "2026-11-27"
+    }
+  ],
+  "ipv6_prefixes": []
+}

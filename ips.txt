@@ -1,2 +1,0 @@
-# NFE.io - IPs de saida (IPv4 e IPv6). Fonte: ips.json.
-34.44.243.117/32

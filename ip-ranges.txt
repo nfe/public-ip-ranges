@@ -1,0 +1,2 @@
+# NFE.io - IPs de saida (IPv4 e IPv6). Fonte: ip-ranges.json.
+34.44.243.117/32

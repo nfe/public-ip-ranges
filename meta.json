@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "syncToken": "1795737600",
+  "createDate": "2026-11-27-00-00-00",
+  "hooks": [
+    "34.44.243.117/32"
+  ],
+  "integrations": [
+    "34.44.243.117/32"
+  ],
+  "domains": {
+    "hooks": [
+      "egress.nfe.io"
+    ],
+    "api": [
+      "api.nfe.io",
+      "api.nfse.io"
+    ],
+    "identity": [
+      "idx.nfe.io"
+    ],
+    "console": [
+      "app.nfe.io"
+    ],
+    "ip_ranges": [
+      "ip-ranges.nfe.io"
+    ]
+  },
+  "webhooks_security": {
+    "sender_user_agent": "HookShoot/2.0",
+    "source_ips_key": "hooks",
+    "signature": {
+      "header": "X-Hub-Signature",
+      "algorithm": "HMAC-SHA1",
+      "signed_content": "raw request body",
+      "format": "sha1=<HEX uppercase>",
+      "secret": "per webhook subscription (shown when the webhook is created or its secret is changed)",
+      "timestamp_in_signature": false
+    },
+    "delivery_headers": {
+      "X-Hook-Id": "delivery id, stable across retries (use for idempotency)",
+      "X-Hook-Attempts": "retry counter, starts at 0",
+      "X-Hook-Event": "event type (e.g. service_invoice)"
+    },
+    "retries": {
+      "max_attempts": 16,
+      "max_window_hours": 45,
+      "success_status": "2xx or 410",
+      "no_retry_status": [
+        400,
+        401,
+        403,
+        404,
+        405,
+        422
+      ]
+    },
+    "recommendation": "Validate X-Hub-Signature on every delivery with a constant-time comparison and deduplicate by X-Hook-Id. IP allowlisting is defense in depth only."
+  },
+  "oidc": {
+    "issuer": "https://idx.nfe.io/realms/nfeio",
+    "discovery": "https://idx.nfe.io/realms/nfeio/.well-known/openid-configuration",
+    "jwks_uri": "https://idx.nfe.io/realms/nfeio/protocol/openid-connect/certs",
+    "token_endpoint": "https://idx.nfe.io/realms/nfeio/protocol/openid-connect/token",
+    "audience": "aztech.platform.api",
+    "legacy": {
+      "issuer": "https://id.nfe.io",
+      "status": "deprecated"
+    }
+  },
+  "links": {
+    "ip_ranges_json": "https://ip-ranges.nfe.io/ip-ranges.json",
+    "ip_ranges_txt": "https://ip-ranges.nfe.io/ip-ranges.txt",
+    "meta_json": "https://ip-ranges.nfe.io/meta.json",
+    "mirror": "https://raw.githubusercontent.com/nfe/public-ip-ranges/main/",
+    "changelog": "https://github.com/nfe/public-ip-ranges/commits/main"
+  },
+  "prefixes": [
+    {
+      "ip_prefix": "34.44.243.117/32",
+      "service": "hooks",
+      "services": [
+        "hooks",
+        "integrations"
+      ],
+      "direction": "egress",
+      "effective_from": "2026-11-27"
+    }
+  ],
+  "ipv6_prefixes": []
+}
