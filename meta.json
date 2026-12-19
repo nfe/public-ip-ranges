@@ -55,6 +55,34 @@
         422
       ]
     },
+    "mtls": {
+      "certificate_type": "ICP-Brasil e-CNPJ A1",
+      "intermediates_url": "https://ip-ranges.nfe.io/ca/intermediates.pem",
+      "intermediates": [
+        {
+          "name": "AC SOLUTI Multipla v5",
+          "fingerprint_sha256": "C2:A4:DE:C2:25:FB:2C:94:0C:A5:46:5A:AB:D6:74:2B:9D:E9:46:6C:25:30:F0:69:AC:D0:6D:24:85:2D:7A:4E",
+          "not_after": "2029-03-02"
+        },
+        {
+          "name": "AC SOLUTI v5",
+          "fingerprint_sha256": "86:D4:58:36:5C:FA:BF:FA:E4:54:2A:B9:8B:99:39:0F:51:9E:C9:D8:31:81:2B:53:00:45:C4:12:AE:6E:B5:B6",
+          "not_after": "2029-03-02"
+        }
+      ],
+      "trust_anchor": {
+        "name": "Autoridade Certificadora Raiz Brasileira v5",
+        "issuer": "ITI (Instituto Nacional de Tecnologia da Informacao)",
+        "url": "https://acraiz.icpbrasil.gov.br/credenciadas/RAIZ/ICP-Brasilv5.crt",
+        "fingerprint_sha256": "CA:A5:3F:C6:09:1C:69:51:88:7C:97:6E:37:8F:6E:F8:9A:A6:37:7C:55:D9:7B:64:75:42:2B:71:ED:7E:9B:17",
+        "not_after": "2029-03-02"
+      },
+      "fingerprints_sha256": {
+        "leaf": "FD:0F:87:20:65:40:57:B7:B0:32:B0:3B:EE:B2:31:CA:89:08:F5:FB:BA:61:03:62:34:5B:90:3D:B3:3E:BB:06"
+      },
+      "not_after": "2027-09-09T12:13:00Z",
+      "rotation": "The leaf expires with the e-CNPJ and changes on every renewal. If you pin the leaf fingerprint, update it on renewal; prefer trusting the ICP-Brasil root and the intermediates."
+    },
     "recommendation": "Validate X-Hub-Signature on every delivery with a constant-time comparison and deduplicate by X-Hook-Id. IP allowlisting is defense in depth only."
   },
   "oidc": {

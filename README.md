@@ -8,6 +8,7 @@ Libere a entrada a partir destes IPs no seu firewall.
 | IPs (JSON, estilo AWS/GitHub) | https://ip-ranges.nfe.io/ip-ranges.json | https://api.nfe.io/ip-ranges | https://raw.githubusercontent.com/nfe/public-ip-ranges/main/ip-ranges.json |
 | IPs (texto, 1 CIDR por linha) | https://ip-ranges.nfe.io/ip-ranges.txt | — | https://raw.githubusercontent.com/nfe/public-ip-ranges/main/ip-ranges.txt |
 | Metadados (IPs, domínios, segurança de webhooks, OIDC; estilo `api.github.com/meta`) | https://ip-ranges.nfe.io/meta.json | https://api.nfe.io/meta | https://raw.githubusercontent.com/nfe/public-ip-ranges/main/meta.json |
+| Intermediárias ICP-Brasil do certificado de cliente mTLS (PEM). A folha vai no handshake; fingerprint no `meta.json` | https://ip-ranges.nfe.io/ca/intermediates.pem | — | https://raw.githubusercontent.com/nfe/public-ip-ranges/main/ca/intermediates.pem |
 | DNS para firewalls com regra por nome | `egress.nfe.io` (registro A) | — | — |
 
 ## Como usar
