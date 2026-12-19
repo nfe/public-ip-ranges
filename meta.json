@@ -81,7 +81,7 @@
         "leaf": "FD:0F:87:20:65:40:57:B7:B0:32:B0:3B:EE:B2:31:CA:89:08:F5:FB:BA:61:03:62:34:5B:90:3D:B3:3E:BB:06"
       },
       "not_after": "2027-09-09T12:13:00Z",
-      "rotation": "The leaf expires with the e-CNPJ and changes on every renewal. If you pin the leaf fingerprint, update it on renewal; prefer trusting the ICP-Brasil root and the intermediates."
+      "rotation": "Pin the leaf fingerprint. The root alone accepts any e-CNPJ. The leaf changes on every renewal; reload this file. Before a renewal, fingerprints_sha256.leaf_next is published: accept leaf or leaf_next."
     },
     "recommendation": "Validate X-Hub-Signature on every delivery with a constant-time comparison and deduplicate by X-Hook-Id. IP allowlisting is defense in depth only."
   },
