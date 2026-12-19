@@ -90,18 +90,12 @@
     "discovery": "https://idx.nfe.io/realms/nfeio/.well-known/openid-configuration",
     "jwks_uri": "https://idx.nfe.io/realms/nfeio/protocol/openid-connect/certs",
     "token_endpoint": "https://idx.nfe.io/realms/nfeio/protocol/openid-connect/token",
-    "audience": "aztech.platform.api",
-    "legacy": {
-      "issuer": "https://id.nfe.io",
-      "status": "deprecated"
-    }
+    "audience": "aztech.platform.api"
   },
   "links": {
     "ip_ranges_json": "https://ip-ranges.nfe.io/ip-ranges.json",
     "ip_ranges_txt": "https://ip-ranges.nfe.io/ip-ranges.txt",
-    "meta_json": "https://ip-ranges.nfe.io/meta.json",
-    "mirror": "https://raw.githubusercontent.com/nfe/public-ip-ranges/main/",
-    "changelog": "https://github.com/nfe/public-ip-ranges/commits/main"
+    "meta_json": "https://ip-ranges.nfe.io/meta.json"
   },
   "prefixes": [
     {
