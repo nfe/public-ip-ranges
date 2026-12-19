@@ -95,9 +95,7 @@
   "links": {
     "ip_ranges_json": "https://ip-ranges.nfe.io/ip-ranges.json",
     "ip_ranges_txt": "https://ip-ranges.nfe.io/ip-ranges.txt",
-    "meta_json": "https://ip-ranges.nfe.io/meta.json",
-    "mirror": "https://raw.githubusercontent.com/nfe/public-ip-ranges/main/",
-    "changelog": "https://github.com/nfe/public-ip-ranges/commits/main"
+    "meta_json": "https://ip-ranges.nfe.io/meta.json"
   },
   "prefixes": [
     {
