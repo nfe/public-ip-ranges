@@ -90,11 +90,7 @@
     "discovery": "https://idx.nfe.io/realms/nfeio/.well-known/openid-configuration",
     "jwks_uri": "https://idx.nfe.io/realms/nfeio/protocol/openid-connect/certs",
     "token_endpoint": "https://idx.nfe.io/realms/nfeio/protocol/openid-connect/token",
-    "audience": "aztech.platform.api",
-    "legacy": {
-      "issuer": "https://id.nfe.io",
-      "status": "deprecated"
-    }
+    "audience": "aztech.platform.api"
   },
   "links": {
     "ip_ranges_json": "https://ip-ranges.nfe.io/ip-ranges.json",
